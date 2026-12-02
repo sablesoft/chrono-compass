@@ -122,7 +122,7 @@ latent unity -> manifestation -> unfolding -> transformation -> integrated unity
 
 East is the first manifested form of a new cycle: an idea, desire, plan, goal, image, or initial impulse. Its red color is associated with clay and living earth — matter in which form begins to appear.
 
-Psychologically, East is associated with the conscious mind, ego, conceptual descriptions, and ordinary human reality. Conceptual **understanding** belongs strongly here.
+Psychologically, East is associated with the conscious mind, ego, conceptual descriptions, and ordinary human reality. Conceptual **understanding** belongs strongly here. Attention belongs to East as a quality of the Dragon (Rod): attention is direction, the principle of direction.
 
 A characteristic trap of East is **fear**, which can bind a person to the already-known world and prevent movement into the next phase.
 
@@ -130,7 +130,7 @@ A characteristic trap of East is **fear**, which can bind a person to the alread
 
 North is ascent, purification, effort, discipline, and connection. Its principal image is the **Tree of Life / World Axis**, connecting different levels of reality.
 
-Air is the moving and mediating element. Psychologically, North is associated with awareness, spirit, attention, and spiritual effort.
+Air is the moving and mediating element. Psychologically, North is associated with awareness, spirit, and spiritual effort.
 
 North is also associated with **clarity**. Clarity can become a second trap when it is mistaken for final truth and spiritual certainty becomes a stopping point.
 
